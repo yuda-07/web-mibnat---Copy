@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@import "tailwindcss";
+
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply bg-surface text-slate-100 font-body antialiased selection:bg-primary selection:text-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-surface-light/60 backdrop-blur-xl border border-white/10 rounded-2xl;
+  }
+  
+  .glass-panel-light {
+    @apply bg-white/5 backdrop-blur-md border border-white/5 rounded-2xl;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full font-medium transition-all duration-300 active:scale-95;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-br from-primary to-primary-light text-white shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5;
+  }
+  
+  .btn-secondary {
+    @apply bg-white/5 border border-white/10 text-white hover:bg-white/10 hover:border-white/20 hover:-translate-y-0.5;
+  }
+
+  .btn-orange {
+    @apply bg-gradient-to-br from-secondary to-secondary-light text-white shadow-lg shadow-secondary/20 hover:shadow-secondary/40 hover:-translate-y-0.5;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-primary;
+  }
+}
+
+/* Custom Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-surface;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-white/10 rounded-full hover:bg-white/20 transition-colors;
+}

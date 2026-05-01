@@ -1,0 +1,126 @@
+{
+  "organization": {
+    "name": "Divisi Minat Bakat",
+    "description": "Organisasi untuk menghubungkan klub, kegiatan, dan anggota.",
+    "address": "Jl. Contoh No. 123, Kota Contoh",
+    "contact": "info@mibnat.example",
+    "teamMembers": [
+      {
+        "id": 1,
+        "name": "Budi Santoso",
+        "role": "Ketua Divisi Minat Bakat",
+        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=300&h=300&q=80",
+        "description": "Memimpin dan bertanggung jawab penuh atas seluruh program kerja divisi.",
+        "instagram": "https://instagram.com/budi_santoso",
+        "twitter": "https://twitter.com/budi_santoso",
+        "website": "https://example.com/budi",
+        "email": "budi@example.com"
+      },
+      {
+        "id": 2,
+        "name": "Siti Aminah",
+        "role": "Wakil Ketua Divisi",
+        "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=300&h=300&q=80",
+        "description": "Mendampingi ketua dan mengawasi implementasi setiap kegiatan bakat.",
+        "instagram": "https://instagram.com/siti_aminah",
+        "twitter": "https://twitter.com/siti_aminah",
+        "website": "https://example.com/siti",
+        "email": "siti@example.com"
+      },
+      {
+        "id": 3,
+        "name": "Andi Pratama",
+        "role": "Koordinator Olahraga",
+        "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=300&h=300&q=80",
+        "description": "Menangani klub Basket, Futsal, Voli, dan turnamen olahraga.",
+        "instagram": "https://instagram.com/andi_pratama",
+        "twitter": "https://twitter.com/andi_pratama",
+        "website": "https://example.com/andi",
+        "email": "andi@example.com"
+      },
+      {
+        "id": 4,
+        "name": "Rina Wijaya",
+        "role": "Koordinator Kesenian",
+        "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=300&h=300&q=80",
+        "description": "Menangani klub Tari, Musik, Teater, dan pagelaran seni.",
+        "instagram": "https://instagram.com/rina_wijaya",
+        "twitter": "https://twitter.com/rina_wijaya",
+        "website": "https://example.com/rina",
+        "email": "rina@example.com"
+      },
+      {
+        "id": 5,
+        "name": "yuda",
+        "role": "staf ahli",
+        "image": "https://res.cloudinary.com/drjlzlimh/image/upload/v1777576421/web-mibnat/xwspvz0hqts2qyq6lcxj.png",
+        "description": "dadadaa",
+        "instagram": "ydua",
+        "twitter": "ydua",
+        "website": "dayd",
+        "email": "yudaandrainsyahh@gmail.com"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": 1,
+      "title": "Open Recruitment Klub E-Sports",
+      "category": "Rekrutmen",
+      "date": "12 Jun 2026",
+      "time": "16:00",
+      "location": "Aula Utama",
+      "status": "Terjadwal",
+      "description": "Lihat peluang gabung di tim E-Sports kampus dan jadi anggota baru."
+    },
+    {
+      "id": 2,
+      "title": "Workshop Desain Grafis — Batch 3",
+      "category": "Workshop",
+      "date": "20 Jun 2026",
+      "time": "13:00",
+      "location": "Studio Seni",
+      "status": "Terjadwal",
+      "description": "Belajar teknik poster digital dan presentasi desain kreatif."
+    },
+    {
+      "id": 3,
+      "title": "Kompetisi Basket Antar Fakultas",
+      "category": "Kompetisi",
+      "date": "05 Jul 2026",
+      "time": "09:00",
+      "location": "Lapangan Indoor",
+      "status": "Terjadwal",
+      "description": "Pertandingan antar fakultas untuk memperebutkan piala kampus."
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "title": "Juara 1 Nasional",
+      "event": "Kompetisi E-Sports 2024",
+      "category": "E-Sports",
+      "year": "2024",
+      "level": "Nasional",
+      "description": "Tim E-Sports berhasil meraih juara pertama di kompetisi tingkat nasional."
+    },
+    {
+      "id": 2,
+      "title": "Penampilan Terbaik",
+      "event": "Festival Seni Kampus 2024",
+      "category": "Seni",
+      "year": "2024",
+      "level": "Kampus",
+      "description": "Klub Seni mendapatkan penghargaan penampilan terbaik dalam festival tahunan."
+    },
+    {
+      "id": 3,
+      "title": "Tim Terbaik",
+      "event": "Liga Futsal Regional 2024",
+      "category": "Olahraga",
+      "year": "2024",
+      "level": "Regional",
+      "description": "Tim Futsal berhasil menjadi tim terbaik di ajang liga regional."
+    }
+  ]
+}
